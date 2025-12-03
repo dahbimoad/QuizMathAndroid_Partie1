@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/margin_medium"
+    android:background="@color/background"
+    android:gravity="center_horizontal">
+
+    <!-- Titre -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textSize="@dimen/text_title"
+        android:textColor="@color/primary"
+        android:textStyle="bold"
+        android:layout_marginBottom="@dimen/margin_medium"/>
+
+    <!-- Score -->
+    <TextView
+        android:id="@+id/tvScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Score : 0 / 0"
+        android:textSize="@dimen/text_score"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="@dimen/margin_large"/>
+
+    <!-- Carte des nombres -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/card_background"
+        android:padding="@dimen/padding_card"
+        android:elevation="4dp"
+        android:gravity="center">
+
+        <!-- Les deux nombres -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvNumber1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="123"
+                android:textSize="@dimen/text_numbers"
+                android:textColor="@color/primary"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvOperator"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" ? "
+                android:textSize="@dimen/text_numbers"
+                android:textColor="@color/text_secondary"
+                android:layout_marginHorizontal="@dimen/margin_medium"/>
+
+            <TextView
+                android:id="@+id/tvNumber2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="456"
+                android:textSize="@dimen/text_numbers"
+                android:textColor="@color/primary"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- Séparateur -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/primary"
+            android:layout_marginVertical="@dimen/margin_medium"/>
+
+        <!-- Résultat -->
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/msg_select_operation"
+            android:textSize="@dimen/text_result"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/margin_large"/>
+
+    <!-- Boutons d'opération -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnAddition"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:text="@string/btn_addition"
+            android:textSize="@dimen/text_button"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/btn_addition"
+            android:layout_marginEnd="@dimen/margin_small"/>
+
+        <Button
+            android:id="@+id/btnSubtraction"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:text="@string/btn_subtraction"
+            android:textSize="@dimen/text_button"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/btn_subtraction"
+            android:layout_marginHorizontal="@dimen/margin_small"/>
+
+        <Button
+            android:id="@+id/btnMultiplication"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:text="@string/btn_multiplication"
+            android:textSize="@dimen/text_button"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/btn_multiplication"
+            android:layout_marginStart="@dimen/margin_small"/>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/margin_large"/>
+
+    <!-- Bouton Générer -->
+    <Button
+        android:id="@+id/btnGenerate"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:text="@string/btn_generate"
+        android:textSize="@dimen/text_button"
+        android:textColor="@color/text_white"
+        android:backgroundTint="@color/btn_generate"/>
+
+</LinearLayout>
